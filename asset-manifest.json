@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/focusai/static/css/main.ccce3b34.css",
-    "main.js": "/focusai/static/js/main.f3f3ef2b.js",
-    "index.html": "/focusai/index.html",
-    "main.ccce3b34.css.map": "/focusai/static/css/main.ccce3b34.css.map",
-    "main.f3f3ef2b.js.map": "/focusai/static/js/main.f3f3ef2b.js.map"
+    "main.css": "/-focusai/static/css/main.3c8278ff.css",
+    "main.js": "/-focusai/static/js/main.8292ee79.js",
+    "index.html": "/-focusai/index.html",
+    "main.3c8278ff.css.map": "/-focusai/static/css/main.3c8278ff.css.map",
+    "main.8292ee79.js.map": "/-focusai/static/js/main.8292ee79.js.map"
   },
   "entrypoints": [
-    "static/css/main.ccce3b34.css",
-    "static/js/main.f3f3ef2b.js"
+    "static/css/main.3c8278ff.css",
+    "static/js/main.8292ee79.js"
   ]
 }
